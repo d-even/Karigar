@@ -1,4 +1,6 @@
 import React from 'react';
+import leenar from '../public/leenar.png';
+import madframe from '../public/madframe.png';
 import coffeeHouse from '../public/coffeHouse.jpg';
 import jetSetGo from '../public/JetSetGo.png';
 import tretha from '../public/Tretha.png';
@@ -7,11 +9,10 @@ import dnyanmandir from '../public/dnyanmandir.png';
 
 const PROJECTS = [
   {
-    title: 'Coffee House',
-    description: 'A warm, aroma-rich website for a neighbourhood coffee shop.',
-    image: coffeeHouse,
-
-    live: 'https://coffee-house-saga.vercel.app/',
+    title: 'Leenar',
+    description: 'A polished website for Leenar.',
+    image: leenar,
+    live: 'https://leenar.vercel.app/',
   },
   {
     title: 'Dnyanmandir Vidyalaya',
@@ -21,18 +22,28 @@ const PROJECTS = [
     live: 'https://www.dnyanmandirvidyalaya.com/',
   },
   {
-    title: 'JetSetGo',
-    description: 'Travel booking website to discover destinations and plan trips.',
-    image: jetSetGo,
- 
-    live: 'https://jet-set-go-j2he-ten.vercel.app/',
+    title: 'Madframe Studios',
+    description: 'A visual showcase for Madframe Studios.',
+    image: madframe,
+    live: 'https://madframesstudios.com/',
+  },
+  {
+    title: 'Coffee House',
+    description: 'A warm, aroma-rich website for a neighbourhood coffee shop.',
+    image: coffeeHouse,
+    live: 'https://coffee-house-saga.vercel.app/',
   },
   {
     title: 'Tretha',
     description: 'E-Commerce website for selling skin care products.',
     image: tretha,
-
     live: 'https://tretha-bio.vercel.app/',
+  },
+  {
+    title: 'JetSetGo',
+    description: 'Travel booking website to discover destinations and plan trips.',
+    image: jetSetGo,
+    live: 'https://jet-set-go-j2he-ten.vercel.app/',
   },
 ];
 

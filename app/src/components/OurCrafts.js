@@ -1,10 +1,10 @@
 import React, { useEffect, useRef, useState } from 'react';
-import coffeeHouse from '../public/coffeHouse.jpg';
-import jetSetGo from '../public/JetSetGo.png';
-import tretha from '../public/Tretha.png';
+import madframe from '../public/madframe.png';
+import leenar from '../public/leenar.png';
+import dnyanmandir from '../public/dnyanmandir.png';
 import { ArrowIcon } from './icons';
 
-// Coffee House banner is shown immediately once the section locks;
+// Madframe banner is shown immediately once the section locks;
 // only the two grid cards reveal progressively as scrolling continues.
 const STEPS = 2;
 
@@ -128,9 +128,9 @@ export default function OurCrafts() {
         <p className="section-label">OUR CRAFTS</p>
 
         <div className="craft-banner">
-          <img src={coffeeHouse} alt="Coffee House storefront" />
-          <span className="craft-badge-script">Coffee House</span>
-          <a className="visit-btn visit-btn--ghost" href="https://coffee-house-saga.vercel.app/">
+          <img src={madframe} alt="Madframe Studios website preview" />
+          <span className="craft-badge-script"></span>
+          <a className="visit-btn visit-btn--ghost" href="https://madframesstudios.com/">
             <span>VISIT NOW</span>
             <ArrowIcon />
           </a>
@@ -138,15 +138,15 @@ export default function OurCrafts() {
 
         <div className="craft-grid">
           <div className="craft-card" style={{ '--progress': stepProgress(0) }}>
-            <img src={jetSetGo} alt="JetSetGo travel poster" />
-            <a className="visit-btn" href="https://jet-set-go-j2he-ten.vercel.app/">
+            <img src={leenar} alt="Leenar website preview" />
+            <a className="visit-btn" href="https://leenar.vercel.app/">
               <span>VISIT NOW</span>
               <ArrowIcon />
             </a>
           </div>
           <div className="craft-card" style={{ '--progress': stepProgress(1) }}>
-            <img src={tretha} alt="Tretha product packaging" />
-            <a className="visit-btn" href="https://tretha-bio.vercel.app/">
+            <img src={dnyanmandir} alt="Dnyanmandir Vidyalaya website preview" />
+            <a className="visit-btn" href="https://www.dnyanmandirvidyalaya.com/">
               <span>VISIT NOW</span>
               <ArrowIcon />
             </a>
